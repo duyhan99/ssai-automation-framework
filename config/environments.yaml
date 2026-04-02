@@ -1,0 +1,5 @@
+default: qa
+
+qa:
+  base_url: "https://qa-player.example.com"
+  headless: false

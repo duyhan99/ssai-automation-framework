@@ -1,0 +1,9 @@
+pytest
+pytest-xdist
+playwright
+requests
+PyYAML
+opencv-python
+ffmpeg-python
+allure-pytest
+Appium-Python-Client
